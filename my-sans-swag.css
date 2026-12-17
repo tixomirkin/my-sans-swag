@@ -1,0 +1,7 @@
+@font-face {
+  font-family: "My Sans Swag";
+  src: url("./my-sans-swag.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
